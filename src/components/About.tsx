@@ -6,11 +6,13 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Full Stack Developer with 4+ years of experience building scalable web
-          applications using React.js, Angular, Next.js, Node.js, and NestJS. Skilled
-          in microservices architecture, CMS development, and low-code platforms.
-          Passionate about creating high-performance, production-ready solutions
-          from concept to deployment.
+          Software Engineer and AI builder currently working as a Lead
+          Consultant in Singapore. I specialise in enterprise systems, BPM
+          platforms, and building intelligent software solutions that simplify
+          complex processes. Over the years, I have contributed to large-scale
+          government systems, cloud migration initiatives, and workflow
+          automation platforms. My goal is to leverage AI and modern technology
+          to create scalable digital products and impactful solutions.
         </p>
       </div>
     </div>

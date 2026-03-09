@@ -89,6 +89,42 @@
   position: relative;
 }
 
+/* Hero Image Styles */
+.hero-image-wrapper {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 2;
+  height: 85%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.character-loaded .hero-image {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-image img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  filter: brightness(0.9) contrast(1.05);
+  mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+
 .character-rim {
   position: absolute;
   width: 400px;
